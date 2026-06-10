@@ -34,6 +34,7 @@ The system supports analyzer communication, result processing, order handling, b
 * Windows desktop middleware
 * External API support
 * Local database support
+* 14 days Free Trial
 * License-based activation
 
 ---
